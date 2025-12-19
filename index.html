@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 用弹性盒子把所有商品卡片居中 */
+        .box {
+            padding: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 设置商品卡片 */
+        /* 让商品卡片上浮 */
+        .box-card:hover {
+            box-shadow: 0px 10px 10px 2px #ccc;
+            transform: translateY(-10px);
+        }
+
+        .box-card {
+            width: 300px;
+            margin: 30px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px 2px #ccc;
+            overflow: hidden;
+            transition: all 0.5s ease;
+        }
+
+        /* 设置商品图片 */
+        .box-card:hover .img {
+            transform: scale(1.3);
+        }
+
+        .keep{
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .img {
+            height: 100%;
+            background-image: url(./images/运动手表.png);
+            background-size: 100% 100%;
+            transition: all 0.7s ease;
+        }
+
+        .img2{
+            background-image:url(./images/苹果手表.png);
+        }
+
+        .img3{
+            background-image:url(./images/耳机.png);
+        }
+
+        .content {
+            padding: 15px 20px;
+        }
+
+        .content .introduction {
+            margin: 10px 0px;
+            color: #818181;
+        }
+
+        .content .price {
+            font-size: 28px;
+            line-height: 28px;
+            color: rgb(238, 24, 24);
+        }
+
+        .yuan-price {
+            font-size: 14px;
+            color: #818181;
+        }
+
+        .button {
+            height: 70px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .button button {
+            width: 130px;
+            height: 45px;
+            border: 0 none;
+            border-radius: 10px;
+            color: white;
+            font-size: 16px;
+            line-height: 16px;
+            text-align: center;
+            transition: all 0.7s ease;
+        }
+
+        button:nth-child(1) {
+            background-color: green;
+        }
+
+        button:nth-child(2) {
+            background-color: red;
+        }
+
+        .button button:hover{
+            background-color: #57585e;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="box-card">
+            <div class="keep">
+                <div class="img"></div>
+            </div>
+            <div class="content">
+                <h2>智能运动手表 Pro</h2>
+                <p class="introduction">全天健康监测，50米防水，超长续航30天，支持多种运动模式。</p>
+                <span class="price"><strong>&#165;899</strong></span>&nbsp;
+                <span class="yuan-price"><del>&#165;1299</del></span>
+            </div>
+            <div class="button">
+                <button class="button-left">加入购物车</button>
+                <button class="button-right">立即购买</button>
+            </div>
+        </div>
+        <div class="box-card">
+            <div class="keep">
+                <div class="img img2"></div>
+            </div>
+            <div class="content">
+                <h2>苹果手表 Pro</h2>
+                <p class="introduction">全天健康监测，50米防水，超长续航30天，支持多种运动模式。</p>
+                <span class="price"><strong>&#165;2299</strong></span>&nbsp;
+                <span class="yuan-price"><del>&#165;3299</del></span>
+            </div>
+            <div class="button">
+                <button class="button-left">加入购物车</button>
+                <button class="button-right">立即购买</button>
+            </div>
+        </div>
+        <div class="box-card">
+            <div class="keep">
+                <div class="img img3"></div>
+            </div>
+            <div class="content">
+                <h2>蓝牙耳机</h2>
+                <p class="introduction">360&deg;环绕音效，20小时续航，IPX7防水，支持语音助手。</p>
+                <span class="price"><strong>&#165;199</strong></span>&nbsp;
+                <span class="yuan-price"><del>&#165;299</del></span>
+            </div>
+            <div class="button">
+                <button class="button-left">加入购物车</button>
+                <button class="button-right">立即购买</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
